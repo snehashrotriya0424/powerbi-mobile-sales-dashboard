@@ -7,12 +7,12 @@ This project focuses on visualizing key sales metrics to empower stakeholders wi
 🛠 Tools & Technologies
 Power BI Desktop: Used for data modeling, DAX calculations, and report visualization.
 
-Data Source: Excel-based dataset (Day - 30 - Mobile Sales Data.xlsx).
+Data Source: Excel-based dataset ( Mobile Sales Data.xlsx).
 
 📂 Repository Contents
 PowerBI Project - Mobile Sales Dashboard.pbix: The primary Power BI project file containing the data model, measures, and dashboard views.
 
-Day - 30 - Mobile Sales Data.xlsx: The raw dataset used for analysis.
+ Mobile Sales Data.xlsx: The raw dataset used for analysis.
 
 📈 Key Features
 Mobile-Optimized Layout: A responsive design ensuring critical KPIs are easily readable on smaller screens.
